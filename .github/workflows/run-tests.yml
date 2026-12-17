@@ -10,6 +10,16 @@ on:
       - 'phpunit.xml.dist'
       - 'composer.json'
       - 'composer.lock'
+      - '.github/workflows/**'
+  # A pull_request run filters on the PR's whole diff, so a PR still gets a
+  # test run after a rebase onto unrelated commits.
+  pull_request:
+    paths:
+      - '**.php'
+      - 'phpunit.xml.dist'
+      - 'composer.json'
+      - 'composer.lock'
+      - '.github/workflows/**'
 
 jobs:
   test:
