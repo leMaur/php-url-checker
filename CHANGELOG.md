@@ -2,6 +2,19 @@
 
 All notable changes to `php-url-checker` will be documented in this file.
 
+## 3.0.0 - 2026-12-17
+
+### What's Changed
+
+* docs: update CHANGELOG for 2.1.1 by @github-actions\[bot\] in https://github.com/leMaur/php-url-checker/pull/40
+* chore(deps): bump stefanzweifel/changelog-updater-action from 1.12.0 to 1.13.3 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/43
+* chore(deps): bump peter-evans/create-pull-request from 8.1.1 to 8.1.3 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/42
+* Run Dependabot auto-merge on pull_request by @leMaur in https://github.com/leMaur/php-url-checker/pull/45
+* Drop PHP 8.2 support by @leMaur in https://github.com/leMaur/php-url-checker/pull/46
+* chore(deps): bump stefanzweifel/changelog-updater-action from 1.13.3 to 1.13.4 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/44
+
+**Full Changelog**: https://github.com/leMaur/php-url-checker/compare/2.1.1...3.0.0
+
 ## 2.1.1 - 2026-10-21
 
 ### What's Changed
@@ -17,15 +30,15 @@ The minimum Guzzle version is now `^7.15.2 || ^8.0.1`. Earlier 7.x releases and 
 
 ### What's Changed
 
-* docs: update CHANGELOG for 2.0.1 by @github-actions[bot] in https://github.com/leMaur/php-url-checker/pull/27
+* docs: update CHANGELOG for 2.0.1 by @github-actions\[bot\] in https://github.com/leMaur/php-url-checker/pull/27
 * docs(ci): correct stale rationale comment in dependabot-auto-merge by @leMaur in https://github.com/leMaur/php-url-checker/pull/28
-* Bump actions/checkout from 6.0.2 to 6.0.3 by @dependabot[bot] in https://github.com/leMaur/php-url-checker/pull/29
-* Bump shivammathur/setup-php from 2.37.1 to 2.37.2 by @dependabot[bot] in https://github.com/leMaur/php-url-checker/pull/30
-* Bump ramsey/composer-install from 5c2bcf28d7b060ef3c601d7b476d5430a7b46c27 to 26d8a556604053a9612623447203a691f406fbe6 by @dependabot[bot] in https://github.com/leMaur/php-url-checker/pull/31
+* Bump actions/checkout from 6.0.2 to 6.0.3 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/29
+* Bump shivammathur/setup-php from 2.37.1 to 2.37.2 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/30
+* Bump ramsey/composer-install from 5c2bcf28d7b060ef3c601d7b476d5430a7b46c27 to 26d8a556604053a9612623447203a691f406fbe6 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/31
 * ci: set persist-credentials: false on checkout steps by @leMaur in https://github.com/leMaur/php-url-checker/pull/32
-* Bump actions/checkout from 6.0.3 to 7.0.0 by @dependabot[bot] in https://github.com/leMaur/php-url-checker/pull/33
-* Bump actions/checkout from 7.0.0 to 7.0.1 by @dependabot[bot] in https://github.com/leMaur/php-url-checker/pull/34
-* Widen guzzlehttp/guzzle constraint to ^7.8 || ^8.0 and add PHP 8.5 to CI by @dependabot[bot] in https://github.com/leMaur/php-url-checker/pull/35
+* Bump actions/checkout from 6.0.3 to 7.0.0 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/33
+* Bump actions/checkout from 7.0.0 to 7.0.1 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/34
+* Widen guzzlehttp/guzzle constraint to ^7.8 || ^8.0 and add PHP 8.5 to CI by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/35
 
 **Full Changelog**: https://github.com/leMaur/php-url-checker/compare/2.0.1...2.1.0
 
@@ -33,12 +46,12 @@ The minimum Guzzle version is now `^7.15.2 || ^8.0.1`. Earlier 7.x releases and 
 
 ### What's Changed
 
-* docs: update CHANGELOG for 2.0.0 by @github-actions[bot] in https://github.com/leMaur/php-url-checker/pull/25
+* docs: update CHANGELOG for 2.0.0 by @github-actions\[bot\] in https://github.com/leMaur/php-url-checker/pull/25
 * chore(ci): add Composer malware + advisory audit gate by @leMaur in https://github.com/leMaur/php-url-checker/pull/26
 
 ### New Contributors
 
-* @github-actions[bot] made their first contribution in https://github.com/leMaur/php-url-checker/pull/25
+* @github-actions\[bot\] made their first contribution in https://github.com/leMaur/php-url-checker/pull/25
 
 **Full Changelog**: https://github.com/leMaur/php-url-checker/compare/2.0.0...2.0.1
 
@@ -46,9 +59,9 @@ The minimum Guzzle version is now `^7.15.2 || ^8.0.1`. Earlier 7.x releases and 
 
 ### What's Changed
 
-* Bump ramsey/composer-install from 3 to 4 by @dependabot[bot] in https://github.com/leMaur/php-url-checker/pull/17
-* Bump dependabot/fetch-metadata from 2.5.0 to 3.0.0 by @dependabot[bot] in https://github.com/leMaur/php-url-checker/pull/18
-* Bump dependabot/fetch-metadata from 3.0.0 to 3.1.0 by @dependabot[bot] in https://github.com/leMaur/php-url-checker/pull/19
+* Bump ramsey/composer-install from 3 to 4 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/17
+* Bump dependabot/fetch-metadata from 2.5.0 to 3.0.0 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/18
+* Bump dependabot/fetch-metadata from 3.0.0 to 3.1.0 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/19
 * chore: drop EOL PHP 8.1, modernize test toolchain by @leMaur in https://github.com/leMaur/php-url-checker/pull/21
 * Add maxRedirects guard to UrlChecker by @leMaur in https://github.com/leMaur/php-url-checker/pull/20
 * chore: SHA-pin all actions + gate Dependabot auto-merge on tests by @leMaur in https://github.com/leMaur/php-url-checker/pull/22
@@ -61,17 +74,17 @@ The minimum Guzzle version is now `^7.15.2 || ^8.0.1`. Earlier 7.x releases and 
 
 ### What's Changed
 
-* Bump dependabot/fetch-metadata from 2.2.0 to 2.3.0 by @dependabot[bot] in https://github.com/leMaur/php-url-checker/pull/6
-* Bump aglipanci/laravel-pint-action from 2.4 to 2.5 by @dependabot[bot] in https://github.com/leMaur/php-url-checker/pull/7
-* Bump dependabot/fetch-metadata from 2.3.0 to 2.4.0 by @dependabot[bot] in https://github.com/leMaur/php-url-checker/pull/8
-* Bump stefanzweifel/git-auto-commit-action from 5 to 6 by @dependabot[bot] in https://github.com/leMaur/php-url-checker/pull/9
+* Bump dependabot/fetch-metadata from 2.2.0 to 2.3.0 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/6
+* Bump aglipanci/laravel-pint-action from 2.4 to 2.5 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/7
+* Bump dependabot/fetch-metadata from 2.3.0 to 2.4.0 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/8
+* Bump stefanzweifel/git-auto-commit-action from 5 to 6 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/9
 * Potential fix for code scanning alert no. 2: Workflow does not contain permissions by @leMaur in https://github.com/leMaur/php-url-checker/pull/10
 * Potential fix for code scanning alert no. 1: Workflow does not contain permissions by @leMaur in https://github.com/leMaur/php-url-checker/pull/11
-* Bump aglipanci/laravel-pint-action from 2.5 to 2.6 by @dependabot[bot] in https://github.com/leMaur/php-url-checker/pull/12
-* Bump actions/checkout from 4 to 5 by @dependabot[bot] in https://github.com/leMaur/php-url-checker/pull/13
-* Bump stefanzweifel/git-auto-commit-action from 6 to 7 by @dependabot[bot] in https://github.com/leMaur/php-url-checker/pull/14
-* Bump actions/checkout from 5 to 6 by @dependabot[bot] in https://github.com/leMaur/php-url-checker/pull/15
-* Bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot[bot] in https://github.com/leMaur/php-url-checker/pull/16
+* Bump aglipanci/laravel-pint-action from 2.5 to 2.6 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/12
+* Bump actions/checkout from 4 to 5 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/13
+* Bump stefanzweifel/git-auto-commit-action from 6 to 7 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/14
+* Bump actions/checkout from 5 to 6 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/15
+* Bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot\[bot\] in https://github.com/leMaur/php-url-checker/pull/16
 
 ### New Contributors
 
