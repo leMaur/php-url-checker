@@ -2,6 +2,37 @@
 
 All notable changes to `php-url-checker` will be documented in this file.
 
+## 4.0.0 - 2026-12-18
+
+### Breaking changes
+
+- A `303` response with a `Location` header is followed. Its status code was returned before.
+- A redirect with a relative `Location` header is followed, and a redirect with no `Location` header (or an empty one) is returned as it is. Both returned status `500` before.
+- A URL that cannot be parsed, such as `http://`, returns status `500` with `FailureKind::InvalidUrl`. `check()` threw a `MalformedUriException` before.
+- `UrlChecker::fake()` serves one queued item per request and then repeats the last one. Every request of a check was served the first item before, so a test that queues several items can now get another result.
+
+### New
+
+- `CheckData::$failureKind` (`Lemaur\UrlChecker\Enums\FailureKind`) tells why a check ended without an HTTP response: `DnsResolution`, `ConnectionFailed`, `Timeout`, `Tls`, `InvalidUrl` or `Unknown`. It is `null` when a server answered. The status code of a failed check is still `500`.
+- `check()` takes a `headers` argument for extra request headers. A `User-Agent` entry replaces the whole default user agent. `Authorization` and `Cookie` are not sent on when a redirect leads to another origin.
+
+### Upgrade
+
+1. Change the constraint to `^4.0`.
+2. If your code treats status `303` or `500` as a final answer, read the breaking changes above: some of those checks now follow the redirect.
+3. If your code catches an exception from `check()` for a malformed URL, test for `FailureKind::InvalidUrl` instead.
+4. If a test queues more than one item with `UrlChecker::fake()`, check that the order matches the requests of the check.
+
+### What's Changed
+
+* docs: update CHANGELOG for 3.0.0 by @github-actions\[bot\] in https://github.com/leMaur/php-url-checker/pull/47
+* Sign the CHANGELOG commit by @leMaur in https://github.com/leMaur/php-url-checker/pull/48
+* Hold new Composer releases for five days by @leMaur in https://github.com/leMaur/php-url-checker/pull/49
+* Run every test job when one of them fails by @leMaur in https://github.com/leMaur/php-url-checker/pull/51
+* Report why a check failed, follow relative redirects, send extra headers by @leMaur in https://github.com/leMaur/php-url-checker/pull/50
+
+**Full Changelog**: https://github.com/leMaur/php-url-checker/compare/3.0.0...4.0.0
+
 ## 3.0.0 - 2026-12-17
 
 ### What's Changed
