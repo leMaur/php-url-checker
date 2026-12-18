@@ -10,6 +10,11 @@ parameters:
             message: '#generic class GuzzleHttp\\HandlerStack does not specify its types#'
             path: src/UrlChecker.php
             reportUnmatched: false
+        # The timeout exceptions exist from Guzzle 8 on; unmatched when analysing against 8.
+        -
+            message: '#Class GuzzleHttp\\Exception\\(Connect|Network|Response)TimeoutException not found#'
+            path: src/Enums/FailureKind.php
+            reportUnmatched: false
 
     paths:
         - src
